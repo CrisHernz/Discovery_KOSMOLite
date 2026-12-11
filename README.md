@@ -11,7 +11,8 @@
 | `objective_active` | `OBJETIVO-001` |
 | `iteration_active` | `ITERACION-005` |
 | `current_stage` | `design` |
-| `last_updated` | 2026-11-30 |
+| Última actualización de artefactos | 2026-11-30 |
+| Publicación del repositorio | 2026-12-10 |
 | Artefactos con ID en este repo | 113 activos (+2 archivados fuera del repo) |
 | Vínculos de trazabilidad | 294 |
 | Artefactos aprobados | 0 |
@@ -63,7 +64,7 @@
 | `docs/` | Tesis, metodología y documentos de apoyo externos al ciclo. |
 | `opencode.json` | Configuración del framework. |
 | `node_modules/`, caches y logs | Dependencias y archivos de ejecución. |
-| VTT/TXT crudos | Fuentes primarias de audio/transcripción; se conservan las transcripciones procesadas en Markdown. |
+| VTT/TXT crudos de transcripción | Fuentes primarias de audio/transcripción; se conservan las transcripciones procesadas en Markdown. |
 | `.../SNAPSHOT-PROTO-20261026-024855/extraido/` | Duplicado exacto de `contenido/`; se conserva una sola copia. |
 | `VDIR-001` y `MOOD-001` | Archivados dentro de `08-bitacora/archivo-diseno-2026-10-25/`; no forman parte de la cadena activa. |
 
@@ -137,7 +138,7 @@ El diseño vigente se realiza en **Figma Design** y se documenta con `DICTADO-DI
 | Tareas de evaluación | 12 (`TAREA-PRUEBA-001–012`) |
 | Recomendaciones UX | 4 (`RECOMENDACION-001–004`) |
 | Cambios de diseño | 4 (`CAMBIO-DISENO-003–006`) |
-| Iteraciones | 2 registradas (`ITERACION-004`, `ITERACION-005`) |
+| Iteraciones | 2 artefactos `ITERACION` (`ITERACION-004/005`); 3 iteraciones de producto en `registry.json` |
 | Artefactos aprobados | 0 |
 
 > Los conteos de esta tabla corresponden a los archivos incluidos en este repositorio. `PROJECT_STATUS.md` puede reportar totales históricos mayores (por ejemplo, 115 artefactos registrados frente a 113 activos aquí).
