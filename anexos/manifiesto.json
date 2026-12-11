@@ -1,0 +1,684 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-10",
+  "source_workspace": "Empatiaq KOSMO Lite",
+  "source_commit": "f1f7b696c615420d803426cb5e4629624dc41d89",
+  "export_commit": null,
+  "note": "Los hashes corresponden a la copia publicada en este repositorio, no al archivo fuente. Para verificar: sha256sum -c anexos/SHA256SUMS",
+  "counts": {
+    "ANEXO-I": 1,
+    "ANEXO-II": 1,
+    "ANEXO-III": 1,
+    "ANEXO-IV": 1,
+    "ANEXO-V": 1,
+    "ANEXO-VIII": 1,
+    "ANEXO-IX": 1,
+    "ANEXO-X": 1,
+    "ANEXO-XI": 1,
+    "ANEXO-XII": 1,
+    "ANEXO-XIII": 44,
+    "ANEXO-XIV": 2,
+    "ANEXO-XV": 17
+  },
+  "total_files": 73,
+  "entries": [
+    {
+      "annex": "ANEXO-I",
+      "dest": "anexos/ANEXO-I-context-elicitation/SKILL.md",
+      "source": ".opencode/skills/context-elicitation/SKILL.md",
+      "kind": "config",
+      "sha256": "b76b2749dc6d3748b3705f9ee3f94fecfe0520f503385cf0de1fe441c4846ed2",
+      "bytes": 5539,
+      "lines": 155
+    },
+    {
+      "annex": "ANEXO-II",
+      "dest": "anexos/ANEXO-II-affinity-diagram/SKILL.md",
+      "source": ".opencode/skills/affinity-diagram/SKILL.md",
+      "kind": "config",
+      "sha256": "559f7d2156f0b1a5dc6862c67f63ed5df775dc9372273d577b3edefc88de08c0",
+      "bytes": 3220,
+      "lines": 101
+    },
+    {
+      "annex": "ANEXO-III",
+      "dest": "anexos/ANEXO-III-persona-profile/SKILL.md",
+      "source": ".opencode/skills/persona-profile/SKILL.md",
+      "kind": "config",
+      "sha256": "c337f06dd1230845d48226a5d366b2587cfc2c9278606afaf6473cea773a643e",
+      "bytes": 6562,
+      "lines": 194
+    },
+    {
+      "annex": "ANEXO-IV",
+      "dest": "anexos/ANEXO-IV-story-map/SKILL.md",
+      "source": ".opencode/skills/story-map/SKILL.md",
+      "kind": "config",
+      "sha256": "f9eae3547e2a0685c0c3effe53fad460d6c5829ff407b4f76a6aba54df765eaf",
+      "bytes": 7586,
+      "lines": 223
+    },
+    {
+      "annex": "ANEXO-V",
+      "dest": "anexos/ANEXO-V-figma-context/SKILL.md",
+      "source": ".opencode/skills/figma-context/SKILL.md",
+      "kind": "config",
+      "sha256": "9dff418d065ae2f0a946bfb7a7f8ba6382d512a934e4aed95edd36f74ff69b06",
+      "bytes": 15713,
+      "lines": 327
+    },
+    {
+      "annex": "ANEXO-VIII",
+      "dest": "anexos/ANEXO-VIII-design-walkthrough/SKILL.md",
+      "source": ".opencode/skills/design-walkthrough/SKILL.md",
+      "kind": "config",
+      "sha256": "f3ae68ebbc01e5568f47cfd746e57dda30a335eab08e42f21a143ddcbfcbf1dc",
+      "bytes": 13575,
+      "lines": 309
+    },
+    {
+      "annex": "ANEXO-IX",
+      "dest": "anexos/ANEXO-IX-navigation-map/SKILL.md",
+      "source": ".opencode/skills/navigation-map/SKILL.md",
+      "kind": "config",
+      "sha256": "88bb07dffde9b3cf976fb6f06f12f52cac6c0cc0dab5623d9f922ba2fef9505d",
+      "bytes": 19744,
+      "lines": 421
+    },
+    {
+      "annex": "ANEXO-X",
+      "dest": "anexos/ANEXO-X-usability-testing/SKILL.md",
+      "source": ".opencode/skills/usability-testing/SKILL.md",
+      "kind": "config",
+      "sha256": "d69173cf34a5f511e568b5417026622534870ec07369466340eafe1a498af05b",
+      "bytes": 15113,
+      "lines": 271
+    },
+    {
+      "annex": "ANEXO-XI",
+      "dest": "anexos/ANEXO-XI-test-transcript-analyzer/SKILL.md",
+      "source": ".opencode/skills/test-transcript-analyzer/SKILL.md",
+      "kind": "config",
+      "sha256": "52b7490e682fedabf5d220e80506d55a12f2d614c904ceab5cb90222b106701e",
+      "bytes": 7069,
+      "lines": 163
+    },
+    {
+      "annex": "ANEXO-XII",
+      "dest": "anexos/ANEXO-XII-orquestador-dcu/AGENTE.md",
+      "source": ".opencode/agents/orquestador-dcu.md",
+      "kind": "config",
+      "sha256": "0d16e9d12ce83b7b9adddd00665d75eba3ed1bc014653e517e38280a61ba2a74",
+      "bytes": 8330,
+      "lines": 135
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/analista.md",
+      "source": ".opencode/agents/analista.md",
+      "kind": "config",
+      "sha256": "5ce055599b8605213c54400fb6fdf5ad4743f7364a3a8fb909d3bdf1d04257c7",
+      "bytes": 3340,
+      "lines": 77
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/diseniador.md",
+      "source": ".opencode/agents/diseniador.md",
+      "kind": "config",
+      "sha256": "60ae9daaf872f378d064b438493cf4cb8c1d0a94cdcc778aee2a910735744232",
+      "bytes": 17425,
+      "lines": 302
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/elicitador.md",
+      "source": ".opencode/agents/elicitador.md",
+      "kind": "config",
+      "sha256": "2445f353fafa5102a2c6b3ea7414995610dc469bab37d91bf1f2ef2de32dd4ad",
+      "bytes": 2036,
+      "lines": 51
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/evaluador.md",
+      "source": ".opencode/agents/evaluador.md",
+      "kind": "config",
+      "sha256": "7ada80d8cb3582621e368271c812bf480efdded177c58fd852a41abd0a68ce0f",
+      "bytes": 6734,
+      "lines": 105
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/investigador.md",
+      "source": ".opencode/agents/investigador.md",
+      "kind": "config",
+      "sha256": "10049db536db4b5cbeabceeac6aea02c15db43ca11afdfd6959546c408021c16",
+      "bytes": 4030,
+      "lines": 80
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/orquestador-dcu.md",
+      "source": ".opencode/agents/orquestador-dcu.md",
+      "kind": "config",
+      "sha256": "0d16e9d12ce83b7b9adddd00665d75eba3ed1bc014653e517e38280a61ba2a74",
+      "bytes": 8330,
+      "lines": 135
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/agentes/planificador.md",
+      "source": ".opencode/agents/planificador.md",
+      "kind": "config",
+      "sha256": "41c1fb01320759c1cd9051a8edfe84607fc94ada9c5f943117f79152acd5845c",
+      "bytes": 3089,
+      "lines": 70
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/affinity-diagram/SKILL.md",
+      "source": ".opencode/skills/affinity-diagram/SKILL.md",
+      "kind": "config",
+      "sha256": "559f7d2156f0b1a5dc6862c67f63ed5df775dc9372273d577b3edefc88de08c0",
+      "bytes": 3220,
+      "lines": 101
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/context-elicitation/SKILL.md",
+      "source": ".opencode/skills/context-elicitation/SKILL.md",
+      "kind": "config",
+      "sha256": "b76b2749dc6d3748b3705f9ee3f94fecfe0520f503385cf0de1fe441c4846ed2",
+      "bytes": 5539,
+      "lines": 155
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/design-foundations/SKILL.md",
+      "source": ".opencode/skills/design-foundations/SKILL.md",
+      "kind": "config",
+      "sha256": "dcaa80802c9ba3cbe5742c36a09039c51aa9ba30ae2da509a112f9d93a3b9e5a",
+      "bytes": 9075,
+      "lines": 234
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/design-walkthrough/SKILL.md",
+      "source": ".opencode/skills/design-walkthrough/SKILL.md",
+      "kind": "config",
+      "sha256": "f3ae68ebbc01e5568f47cfd746e57dda30a335eab08e42f21a143ddcbfcbf1dc",
+      "bytes": 13575,
+      "lines": 309
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/discovery-interview/SKILL.md",
+      "source": ".opencode/skills/discovery-interview/SKILL.md",
+      "kind": "config",
+      "sha256": "6f89e106da4094909d7f7a59244fdf0bd91b4e0de3d1541411f6f3908f43de35",
+      "bytes": 9351,
+      "lines": 248
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/figma-context/SKILL.md",
+      "source": ".opencode/skills/figma-context/SKILL.md",
+      "kind": "config",
+      "sha256": "9dff418d065ae2f0a946bfb7a7f8ba6382d512a934e4aed95edd36f74ff69b06",
+      "bytes": 15713,
+      "lines": 327
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/forms-exporter/SKILL.md",
+      "source": ".opencode/skills/forms-exporter/SKILL.md",
+      "kind": "config",
+      "sha256": "9ac9efeeab69aecea87dca2e74d23dcc46c1f69e580f95c2ac7ef198ed560174",
+      "bytes": 1783,
+      "lines": 51
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/heuristic-evaluation/SKILL.md",
+      "source": ".opencode/skills/heuristic-evaluation/SKILL.md",
+      "kind": "config",
+      "sha256": "8f05b750c987c0b3858c7bc254f69894c90c476f9a8d1d12db8cbe32e00a6d81",
+      "bytes": 7178,
+      "lines": 183
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/journey-map/SKILL.md",
+      "source": ".opencode/skills/journey-map/SKILL.md",
+      "kind": "config",
+      "sha256": "b47fcc303c22c982184d91323bb33f10207f0e25cf550de34d70c27b89108a45",
+      "bytes": 3736,
+      "lines": 114
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/moodboard-designer/SKILL.md",
+      "source": ".opencode/skills/moodboard-designer/SKILL.md",
+      "kind": "config",
+      "sha256": "71a756a2d0de40f1ecc480259bb27971936142453fb94e80e271f59911897c20",
+      "bytes": 7636,
+      "lines": 253
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/navigation-map/SKILL.md",
+      "source": ".opencode/skills/navigation-map/SKILL.md",
+      "kind": "config",
+      "sha256": "88bb07dffde9b3cf976fb6f06f12f52cac6c0cc0dab5623d9f922ba2fef9505d",
+      "bytes": 19744,
+      "lines": 421
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/persona-profile/SKILL.md",
+      "source": ".opencode/skills/persona-profile/SKILL.md",
+      "kind": "config",
+      "sha256": "c337f06dd1230845d48226a5d366b2587cfc2c9278606afaf6473cea773a643e",
+      "bytes": 6562,
+      "lines": 194
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/prototype-analysis/SKILL.md",
+      "source": ".opencode/skills/prototype-analysis/SKILL.md",
+      "kind": "config",
+      "sha256": "c311ea786618e8aac7f4d9a864dcc6dc88d34284b53afd5b8402aa235d4d7df8",
+      "bytes": 16975,
+      "lines": 299
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/prototype-intake/SKILL.md",
+      "source": ".opencode/skills/prototype-intake/SKILL.md",
+      "kind": "config",
+      "sha256": "b12a5265b0671ba16c9c09729e2adac570dc48f3f1691112ffbfac525320b254",
+      "bytes": 10010,
+      "lines": 203
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/prototype-refinement/SKILL.md",
+      "source": ".opencode/skills/prototype-refinement/SKILL.md",
+      "kind": "config",
+      "sha256": "620dd850eecefcc28f7f6b42d12925611408f6cc7dbacb7a06c4cc047abd2810",
+      "bytes": 14078,
+      "lines": 306
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/screen-design/SKILL.md",
+      "source": ".opencode/skills/screen-design/SKILL.md",
+      "kind": "config",
+      "sha256": "8eb0b74888e79e7b914cccc5ce45a5b0692c966751206fc161f59e5e204e4011",
+      "bytes": 11820,
+      "lines": 263
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/story-map/SKILL.md",
+      "source": ".opencode/skills/story-map/SKILL.md",
+      "kind": "config",
+      "sha256": "f9eae3547e2a0685c0c3effe53fad460d6c5829ff407b4f76a6aba54df765eaf",
+      "bytes": 7586,
+      "lines": 223
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/test-transcript-analyzer/SKILL.md",
+      "source": ".opencode/skills/test-transcript-analyzer/SKILL.md",
+      "kind": "config",
+      "sha256": "52b7490e682fedabf5d220e80506d55a12f2d614c904ceab5cb90222b106701e",
+      "bytes": 7069,
+      "lines": 163
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/transcript-processor/SKILL.md",
+      "source": ".opencode/skills/transcript-processor/SKILL.md",
+      "kind": "config",
+      "sha256": "1ab3fbe51af8b8ef83a49c7af22fb6bf4310d8d9c1a802efda4eb663dd38890e",
+      "bytes": 4373,
+      "lines": 117
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/usability-testing/SKILL.md",
+      "source": ".opencode/skills/usability-testing/SKILL.md",
+      "kind": "config",
+      "sha256": "d69173cf34a5f511e568b5417026622534870ec07369466340eafe1a498af05b",
+      "bytes": 15113,
+      "lines": 271
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/skills/visual-direction/SKILL.md",
+      "source": ".opencode/skills/visual-direction/SKILL.md",
+      "kind": "config",
+      "sha256": "904f6698f22405db81d701165ed811099564ad9ff6e053eb66b8c1925a25e306",
+      "bytes": 6951,
+      "lines": 226
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/actualizar-navegacion.md",
+      "source": ".opencode/commands/actualizar-navegacion.md",
+      "kind": "config",
+      "sha256": "a5462c7f719aeccab646bd9c65e487e6dbe18642b27079d6b922822aacad86c2",
+      "bytes": 3269,
+      "lines": 47
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/agregar-insight.md",
+      "source": ".opencode/commands/agregar-insight.md",
+      "kind": "config",
+      "sha256": "fcb8b154a49d7b05a2f14910ab260b2910fe32bdf76e24057f05d11632fb93ae",
+      "bytes": 2349,
+      "lines": 58
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/analizar-prototipo.md",
+      "source": ".opencode/commands/analizar-prototipo.md",
+      "kind": "config",
+      "sha256": "cede5ce63073d9f9c08043667fddb699e690311ced625f8f11c36c6a6587b739",
+      "bytes": 2871,
+      "lines": 43
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-bitacora.md",
+      "source": ".opencode/commands/dcu-bitacora.md",
+      "kind": "config",
+      "sha256": "7fe9341c81ced849d623b61238c181354129407e0564df060abd63b8060351b7",
+      "bytes": 1561,
+      "lines": 56
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-init.md",
+      "source": ".opencode/commands/dcu-init.md",
+      "kind": "config",
+      "sha256": "d92b1462a5bd96b3158335023d529919afdd6319022cc6d8b4797480e4ade03a",
+      "bytes": 5892,
+      "lines": 152
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-iteration-close.md",
+      "source": ".opencode/commands/dcu-iteration-close.md",
+      "kind": "config",
+      "sha256": "f9179eec8bbdeb149efbb90ed6444ecb99805d89c6174db8ef5ae883984fee33",
+      "bytes": 1168,
+      "lines": 7
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-plan.md",
+      "source": ".opencode/commands/dcu-plan.md",
+      "kind": "config",
+      "sha256": "9f1b80416a1f7caa1eb6cee51fed66e34336c5e42c7b8269eaf337b39d0560f3",
+      "bytes": 2998,
+      "lines": 71
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-reporte.md",
+      "source": ".opencode/commands/dcu-reporte.md",
+      "kind": "config",
+      "sha256": "82dedcfda1d0f4f39c956e12667a928c7392f68420049d0ad0f854682fda7a89",
+      "bytes": 873,
+      "lines": 7
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-status.md",
+      "source": ".opencode/commands/dcu-status.md",
+      "kind": "config",
+      "sha256": "1c9cb72680818d8d4cd76b400b2cb5306d885d77689438600f88ab4374ec9c33",
+      "bytes": 1959,
+      "lines": 54
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/dcu-validate.md",
+      "source": ".opencode/commands/dcu-validate.md",
+      "kind": "config",
+      "sha256": "c75f074c933fc80c309d69e2d712b2157ecedb0e2ef051b9c7392d5a37db952e",
+      "bytes": 828,
+      "lines": 31
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/descargar-prototipo.md",
+      "source": ".opencode/commands/descargar-prototipo.md",
+      "kind": "config",
+      "sha256": "d2b8308381b3edabda0769c1dc8e4271a624e98f9cf03ad138a20f1e1c4e23f8",
+      "bytes": 2439,
+      "lines": 50
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/migrar-identificadores.md",
+      "source": ".opencode/commands/migrar-identificadores.md",
+      "kind": "config",
+      "sha256": "b5a7b722863fb556f2e4f2c33b6cfe0cd7d103a77a0a13ef651e99b461b01537",
+      "bytes": 1107,
+      "lines": 38
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/procesar-dictado-diseno.md",
+      "source": ".opencode/commands/procesar-dictado-diseno.md",
+      "kind": "config",
+      "sha256": "0068f0a9e1db0c507f614b49b85136199a3750509181687f3bbb1289969d83d0",
+      "bytes": 2506,
+      "lines": 38
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/procesar-transcripcion.md",
+      "source": ".opencode/commands/procesar-transcripcion.md",
+      "kind": "config",
+      "sha256": "008d675694e1310ef6c8dc0c922048a7419e15b9bf9d16e566038d6d487fdad7",
+      "bytes": 1804,
+      "lines": 51
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/comandos/refinar-prototipo.md",
+      "source": ".opencode/commands/refinar-prototipo.md",
+      "kind": "config",
+      "sha256": "d27bb53e0fbd1a05df1de17f21f2030072f3a49c1c8cfa0b24b22f92314193c8",
+      "bytes": 2094,
+      "lines": 37
+    },
+    {
+      "annex": "ANEXO-XIII",
+      "dest": "anexos/ANEXO-XIII-catalogo-configuracion/opencode.json",
+      "source": "opencode.json",
+      "kind": "config",
+      "sha256": "3674649905e9524668f26c2e1583344a3099291b10af1346cc3d779324d3de93",
+      "bytes": 2692,
+      "lines": 63
+    },
+    {
+      "annex": "ANEXO-XIV",
+      "dest": "anexos/ANEXO-XIV-catalogo-artefactos/archivados/MOOD-001.md",
+      "source": "08-bitacora/archivo-diseno-2026-10-25/MOOD-001.md",
+      "kind": "archived_artifact",
+      "sha256": "7f3fffd67ed5043842cb6d1dfb922dc12613f5a2662a52b896c4efa7ccb821ec",
+      "bytes": 7180,
+      "lines": 218
+    },
+    {
+      "annex": "ANEXO-XIV",
+      "dest": "anexos/ANEXO-XIV-catalogo-artefactos/archivados/VDIR-001.md",
+      "source": "08-bitacora/archivo-diseno-2026-10-25/VDIR-001.md",
+      "kind": "archived_artifact",
+      "sha256": "db191dd92a780a552b56bd6869f046c8df938521debcb0f75b07a744ccf7f649",
+      "bytes": 9345,
+      "lines": 231
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/01-OBJETIVO-001-brief-inicial.md",
+      "source": "01-planificacion/brief-inicial.md",
+      "kind": "sample",
+      "sha256": "0a911c64a57afa7a00d33ce16c8c4fb86cb32170b0641fb6e690a33569233a1e",
+      "bytes": 4818,
+      "lines": 117
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/02-EVIDENCIA-017.md",
+      "source": "02-investigacion/analisis/evidencias/EVIDENCIA-017.md",
+      "kind": "sample",
+      "sha256": "a3e1c2b643cf8d91984442a86cff3f695b1199e86de47d80c66c24f6a2ee1c58",
+      "bytes": 2461,
+      "lines": 53
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/03-HALLAZGO-010.md",
+      "source": "02-investigacion/analisis/hallazgos/HALLAZGO-010.md",
+      "kind": "sample",
+      "sha256": "bbbbf0b948bbab72601a474fc869dc9d56bee4c00794c1b0e8cfa73e2ba5ac07",
+      "bytes": 2710,
+      "lines": 59
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/04-INSIGHT-002.md",
+      "source": "03-analisis/INSIGHT-002.md",
+      "kind": "sample",
+      "sha256": "87bc355e0cf69f95e2e449f8ad8d2496903629b52ef288a08e17a7eda2df73fd",
+      "bytes": 5305,
+      "lines": 105
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/05-NECESIDAD-003.md",
+      "source": "03-analisis/NECESIDAD-003.md",
+      "kind": "sample",
+      "sha256": "b5c76db0d87f519addbfada61d952e022aaaf36b3b7a8dfbeef28a758e127c74",
+      "bytes": 3411,
+      "lines": 88
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/06-PERSONA-001.md",
+      "source": "03-analisis/personas/PERSONA-001.md",
+      "kind": "sample",
+      "sha256": "f108fbba477487d2a74968d4c149109a6c885346ea29580bce2b034e1382c6d0",
+      "bytes": 8001,
+      "lines": 177
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/07-JOURNEY-001.md",
+      "source": "03-analisis/journeys/JOURNEY-001.md",
+      "kind": "sample",
+      "sha256": "29410f528c0811e791ae44d8ff5fa55f0fc9da2a6782e20e8cff93b24654b9cc",
+      "bytes": 12408,
+      "lines": 214
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/08-STORY-MAP-001.md",
+      "source": "03-analisis/story-maps/STORY-MAP-001.md",
+      "kind": "sample",
+      "sha256": "8d76321a9a3809063adb86870efc6bc8ade5fcb6399171fd798abf2e708ed1b1",
+      "bytes": 14546,
+      "lines": 213
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/09-MVP.md",
+      "source": "03-analisis/RELEASE-MVP.md",
+      "kind": "sample",
+      "sha256": "4945da88f2420ecab17a1d554fe6f5c8d1bf87cce4fc5a189113e6d6ad752442",
+      "bytes": 8177,
+      "lines": 169
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/10-FUNDAMENTOS-001.md",
+      "source": "04-diseno/fundamentos/FUNDAMENTOS-001.md",
+      "kind": "sample",
+      "sha256": "c059d8919e55f5c37f7c6fc78a0d99ff36fc202a3c855e903109a0da519fc23b",
+      "bytes": 10467,
+      "lines": 203
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/12-MAPA-NAVEGACION-001.md",
+      "source": "04-diseno/mapa-navegacional/MAPA-NAVEGACION-001.md",
+      "kind": "sample",
+      "sha256": "095340d0ca5b6fb8a5f0749b38fad36c0396cd80db95f5897ecddc4a1e32cd70",
+      "bytes": 18577,
+      "lines": 320
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/13-TAREA-PRUEBA-007.md",
+      "source": "05-evaluacion/tareas/TAREA-PRUEBA-007.md",
+      "kind": "sample",
+      "sha256": "12c2ccacdcf3541e9514b04368b50725e0dae8000c05d0852975dcb754ba6ee0",
+      "bytes": 2558,
+      "lines": 74
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/14-PLAN-PRUEBA-001.md",
+      "source": "05-evaluacion/planes/PLAN-PRUEBA-001.md",
+      "kind": "sample",
+      "sha256": "a429414cea72f0494ca0dc5539c96c453c7027e104477c61b95feb09ea65d03d",
+      "bytes": 15388,
+      "lines": 312
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/15-SESION-PRUEBA-001.md",
+      "source": "05-evaluacion/sesiones/SESION-PRUEBA-001.md",
+      "kind": "sample",
+      "sha256": "b00b8cdf754ac899c92c231458ccae7046206109da5f6316fbb92fd3113d617a",
+      "bytes": 16471,
+      "lines": 354
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/16-RECOMENDACION-001.md",
+      "source": "05-evaluacion/recomendaciones/RECOMENDACION-001.md",
+      "kind": "sample",
+      "sha256": "cb8afa218fccea484f9ac15c394fcdf0e8e7fc2baa56cfaefc66e9d61a1b7118",
+      "bytes": 1856,
+      "lines": 56
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/17-ITERACION-005.md",
+      "source": "06-iteracion/ITERACION-005-investigacion-aclaracion.md",
+      "kind": "sample",
+      "sha256": "aeb985646b373ad2a49ef96c100a0fb3271c9099fe00d300a9a0e5bd95645c0d",
+      "bytes": 31737,
+      "lines": 346
+    },
+    {
+      "annex": "ANEXO-XV",
+      "dest": "anexos/ANEXO-XV-muestras-artefactos/11-PANTALLAS-001-extracto.md",
+      "source": "04-diseno/pantallas/PANTALLAS-001.md",
+      "source_range": "1137-1318",
+      "kind": "extract",
+      "sha256": "24de14f7330eac786eecda6a96e5acd074d596cfeae082e6e21757454627bbcf",
+      "bytes": 13283,
+      "lines": 187
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["PROJECT_STATUS.md"],
+  "agent": {
+    "elicitador": {
+      "mode": "subagent",
+      "description": "Obtiene objetivo, contexto y documentación inicial del proyecto (Framework Stage: planning)",
+      "permission": { "edit": "allow", "bash": "deny" }
+    },
+    "planificador": {
+      "mode": "subagent",
+      "description": "Convierte el objetivo en preguntas y plan de investigación (Framework Stage: planning)",
+      "permission": { "edit": "allow", "bash": "deny" }
+    },
+    "investigador": {
+      "mode": "subagent",
+      "description": "Gestiona fuentes, participantes, entrevistas, transcripciones, evidencias y hallazgos (Framework Stage: research)",
+      "permission": { "edit": "allow", "bash": "deny" }
+    },
+    "analista": {
+      "mode": "subagent",
+      "description": "Trabaja desde evidencias y hallazgos revisados para producir insights, necesidades, personas, journeys, oportunidades y story maps (Framework Stage: analysis)",
+      "permission": { "edit": "allow", "bash": "deny" }
+    },
+    "diseniador": {
+      "mode": "subagent",
+      "description": "Crea direcciones visuales, moodboards, fundamentos, pantallas, mapas navegacionales y prompts maestros para Figma Design; procesa el recorrido/dictado del diseño y prepara la reconciliación de MAPA-NAVEGACION/PANTALLAS; en el flujo legado, descarga y analiza prototipos exportados (Framework Stage: design)",
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "deny",
+          "node *prototype-intake.mjs*": "allow"
+        }
+      }
+    },
+    "evaluador": {
+      "mode": "subagent",
+      "description": "Realiza pruebas de usabilidad y evaluación heurística; verifica DICTADO-DISENO/MAPA-NAVEGACION (o ANALISIS-PROTO/MAPA-NAVEGACION en el flujo legado) antes de planificar (Framework Stage: evaluation)",
+      "permission": { "edit": "allow", "bash": "deny" }
+    },
+    "orquestador-dcu": {
+      "mode": "subagent",
+      "description": "Coordina el ciclo DCU completo, gestiona estados, dependencias, compuertas de aprobación y trazabilidad asistida (Framework Stage: coordination)",
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "*": "deny",
+          "node *dcu-validate.mjs*": "allow",
+          "node *migrate-identifiers.mjs*": "allow"
+        },
+        "task": {
+          "elicitador": "allow",
+          "planificador": "allow",
+          "investigador": "allow",
+          "analista": "allow",
+          "diseniador": "allow",
+          "evaluador": "allow"
+        }
+      }
+    }
+  }
+}

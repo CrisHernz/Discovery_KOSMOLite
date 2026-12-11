@@ -2,7 +2,7 @@
 
 > Repositorio documental de los artefactos producidos en el ciclo de **Diseño Centrado en el Usuario (DCU)** de **KOSMO Lite**, estructurado según **ISO 9241-210:2019** y generado con el framework [Empatiaq](https://github.com/CrisHernz/Empatiaq).
 >
-> **Este repositorio no contiene el framework Empatiaq.** Contiene únicamente los artefactos del proyecto, su trazabilidad y los contratos necesarios para interpretarlos.
+> **Este repositorio no contiene el framework Empatiaq ejecutable.** Contiene los artefactos del proyecto, su trazabilidad y los contratos necesarios para interpretarlos. Las copias de agentes, skills y comandos se incluyen únicamente como **anexos documentales** en `anexos/`.
 
 | Campo | Valor |
 |---|---|
@@ -13,7 +13,8 @@
 | `current_stage` | `design` |
 | Última actualización de artefactos | 2026-11-30 |
 | Publicación del repositorio | 2026-12-10 |
-| Artefactos con ID en este repo | 113 activos (+2 archivados fuera del repo) |
+| Artefactos con ID en este repo | 115 (113 activos + 2 archivados en el Anexo XIV) |
+| Anexos publicados | 16 (`ANEXO-I`–`ANEXO-XVI`) |
 | Vínculos de trazabilidad | 294 |
 | Artefactos aprobados | 0 |
 
@@ -51,6 +52,7 @@
 | `06-iteracion/` | Iteraciones del proyecto y documento de requisitos de edición híbrida. |
 | `_contracts/` | Reglas de metadatos, identificadores y aprobación. |
 | `_traceability/` | Vínculos, matriz, checkpoint y registro de iteraciones. |
+| `anexos/` | Anexos I–XVI: copias de agentes y skills, catálogo de artefactos, muestras y guía de figuras. |
 | `PROJECT_STATUS.md` | Estado operativo resumido del proyecto. |
 | `README.md` | Este documento. |
 
@@ -58,20 +60,19 @@
 
 | Excluido | Motivo |
 |---|---|
-| `08-bitacora/` | Sesiones, prompts y resultados de trabajo. Excluida por decisión del proyecto. |
-| `.opencode/` | Framework Empatiaq (agentes, comandos, skills, scripts y dependencias). |
+| `08-bitacora/` | Sesiones, prompts y resultados de trabajo. Se excluye completa, salvo `VDIR-001` y `MOOD-001`, que se conservan como artefactos archivados en el Anexo XIV. |
+| `.opencode/` | Framework Empatiaq (agentes, comandos, skills, scripts y dependencias). Las copias de agentes, skills y comandos sí están en `anexos/ANEXO-XIII-catalogo-configuracion/`. |
 | `templates/` | Plantillas del framework. |
 | `docs/` | Tesis, metodología y documentos de apoyo externos al ciclo. |
-| `opencode.json` | Configuración del framework. |
+| `opencode.json` (raíz) | Configuración del framework. La copia publicada como anexo está en `anexos/ANEXO-XIII-catalogo-configuracion/opencode.json`. |
 | `node_modules/`, caches y logs | Dependencias y archivos de ejecución. |
 | VTT/TXT crudos de transcripción | Fuentes primarias de audio/transcripción; se conservan las transcripciones procesadas en Markdown. |
 | `.../SNAPSHOT-PROTO-20261026-024855/extraido/` | Duplicado exacto de `contenido/`; se conserva una sola copia. |
-| `VDIR-001` y `MOOD-001` | Archivados dentro de `08-bitacora/archivo-diseno-2026-10-25/`; no forman parte de la cadena activa. |
 
 ### 1.3. Nota de integridad
 
 - Las referencias a rutas `VTT`/`TXT` dentro del frontmatter son **referencias de procedencia histórica**. Los archivos crudos no se distribuyen en este repositorio; las transcripciones procesadas sí están en `02-investigacion/transcripciones/` y `05-evaluacion/transcripciones/`.
-- `FUNDAMENTOS-001` menciona `VDIR-001` y `MOOD-001` como antecedentes archivados. Esos dos artefactos están fuera de este repositorio; se conserva la referencia documental, no los archivos.
+- `FUNDAMENTOS-001` menciona `VDIR-001` y `MOOD-001` como antecedentes archivados. Esos dos artefactos se conservan en `anexos/ANEXO-XIV-catalogo-artefactos/archivados/`; el resto de `08-bitacora/` no se distribuye.
 - El snapshot del prototipo conserva `contenido/`, `inventario/`, `_snapshot.md` y el ZIP original para verificar los hashes. Se eliminó únicamente la copia `extraido/`, idéntica a `contenido/`.
 - `PROJECT_STATUS.md` puede mencionar rutas del framework (`.opencode/scripts/...`) y comandos como `/dcu-status`. Esos comandos requieren el framework Empatiaq, que se instala aparte.
 
@@ -117,8 +118,8 @@ El diseño vigente se realiza en **Figma Design** y se documenta con `DICTADO-DI
 
 | Métrica | Valor |
 |---|---:|
-| Artefactos con ID en este repo | 113 |
-| Artefactos archivados fuera del repo | 2 (`VDIR-001`, `MOOD-001`) |
+| Artefactos con ID en este repo | 115 (113 activos + 2 archivados en el Anexo XIV) |
+| Anexos publicados | 16 (`ANEXO-I`–`ANEXO-XVI`) |
 | Vínculos registrados | 294 |
 | Entrevistas registradas | 2 (`ENTREVISTA-001` placeholder; `ENTREVISTA-002` de validación) |
 | Evidencias | 29 (`EVIDENCIA-001–029`) |
@@ -141,7 +142,7 @@ El diseño vigente se realiza en **Figma Design** y se documenta con `DICTADO-DI
 | Iteraciones | 2 artefactos `ITERACION` (`ITERACION-004/005`); 3 iteraciones de producto en `registry.json` |
 | Artefactos aprobados | 0 |
 
-> Los conteos de esta tabla corresponden a los archivos incluidos en este repositorio. `PROJECT_STATUS.md` puede reportar totales históricos mayores (por ejemplo, 115 artefactos registrados frente a 113 activos aquí).
+> Los 115 artefactos con `artifact_id` incluyen 113 activos en las etapas 01–06 y 2 archivados (`VDIR-001`, `MOOD-001`) en el Anexo XIV. `06-iteracion/requisitos-edicion-hibrida.md` es un documento de trabajo sin `artifact_id` y no se cuenta. `PROJECT_STATUS.md` reporta el mismo total de 115.
 
 ### 3.3. Distribución por estado
 
@@ -153,7 +154,7 @@ El diseño vigente se realiza en **Figma Design** y se documenta con `DICTADO-DI
 | `ready_for_analysis` | Snapshot listo para análisis. | 1 |
 | `completed` | Trabajo concluido (tareas ejecutadas). | 6 |
 
-> Los conteos se calcularon sobre los 113 artefactos con `artifact_id` incluidos en este repositorio. No incluyen `VDIR-001` ni `MOOD-001`, que están archivados en `08-bitacora/` y fuera del alcance de este repo. Por eso `PROJECT_STATUS.md` reporta 115 artefactos registrados.
+> Los conteos de estado se calcularon sobre los 113 artefactos activos. Los dos archivados (`VDIR-001`, `MOOD-001`) están en `draft`, por lo que el total del catálogo es 77 `draft`, 28 `documented`, 6 `completed`, 3 `pending_approval` y 1 `ready_for_analysis` = 115. El documento de trabajo `06-iteracion/requisitos-edicion-hibrida.md` no tiene `artifact_id` y no se incluye en la distribución.
 
 ---
 
@@ -274,11 +275,43 @@ Discovery_KOSMOLite/
 │   │   └── TAREA-PRUEBA-001.md … TAREA-PRUEBA-012.md
 │   └── transcripciones/
 │       └── SESION-PRUEBA-001-transcripcion.md
-└── 06-iteracion/
-    ├── _manifest.md
-    ├── ITERACION-004-simplificacion-diseno.md
-    ├── ITERACION-005-investigacion-aclaracion.md
-    └── requisitos-edicion-hibrida.md
+├── 06-iteracion/
+│   ├── _manifest.md
+│   ├── ITERACION-004-simplificacion-diseno.md
+│   ├── ITERACION-005-investigacion-aclaracion.md
+│   └── requisitos-edicion-hibrida.md
+└── anexos/
+    ├── README.md
+    ├── _manifiesto.md
+    ├── manifiesto.json
+    ├── SHA256SUMS
+    ├── _scripts/
+    ├── ANEXO-I-context-elicitation/
+    │   ├── LEEME.md
+    │   └── SKILL.md
+    ├── …
+    ├── ANEXO-VI-mockups-excalidraw/
+    │   ├── LEEME.md
+    │   └── imagenes/
+    ├── ANEXO-VII-prototipo-figma/
+    │   ├── LEEME.md
+    │   └── imagenes/
+    ├── ANEXO-XIII-catalogo-configuracion/
+    │   ├── README.md
+    │   ├── agentes/
+    │   ├── skills/
+    │   ├── comandos/
+    │   └── opencode.json
+    ├── ANEXO-XIV-catalogo-artefactos/
+    │   ├── README.md
+    │   ├── catalogo.md
+    │   ├── catalogo.csv
+    │   └── archivados/
+    ├── ANEXO-XV-muestras-artefactos/
+    │   └── 01-…md … 17-…md
+    └── ANEXO-XVI-guia-figuras/
+        ├── README.md
+        └── FIGURAS.md
 ```
 
 ### 4.1. Función de cada carpeta
@@ -293,6 +326,25 @@ Discovery_KOSMOLite/
 | `06-iteracion/` | Registrar qué se itera, por qué y qué artefactos se afectan. | `06-iteracion/_manifest.md` |
 | `_contracts/` | Reglas comunes de metadatos, identificadores y aprobación. | `_contracts/*.md` |
 | `_traceability/` | Vínculos, matriz, checkpoint y registro de iteraciones. | `_traceability/_manifest.md` |
+| `anexos/` | Copias de agentes y skills, catálogo de artefactos, muestras y guía de figuras para el documento. | `anexos/README.md` |
+
+### 4.2. Anexos para el documento
+
+Los anexos conservan la numeración usada en el capítulo: **I–XII** son las copias citadas de skills y del agente orquestador; **XIII–XVI** son el catálogo completo, las muestras y la guía de figuras.
+
+| Anexo | Contenido | Entrada |
+|---|---|---|
+| I–V | Skills `context-elicitation`, `affinity-diagram`, `persona-profile`, `story-map`, `figma-context` | `anexos/ANEXO-I-…/SKILL.md` … |
+| VI | Mockups de baja fidelidad (Excalidraw) | `anexos/ANEXO-VI-mockups-excalidraw/LEEME.md` |
+| VII | Prototipo de alta fidelidad (Figma Design) | `anexos/ANEXO-VII-prototipo-figma/LEEME.md` |
+| VIII–XI | Skills `design-walkthrough`, `navigation-map`, `usability-testing`, `test-transcript-analyzer` | `anexos/ANEXO-VIII-…/SKILL.md` … |
+| XII | Agente `orquestador-dcu` | `anexos/ANEXO-XII-orquestador-dcu/AGENTE.md` |
+| XIII | Configuración completa: 7 agentes, 21 skills, 15 comandos y `opencode.json` | `anexos/ANEXO-XIII-catalogo-configuracion/README.md` |
+| XIV | Catálogo de los 115 artefactos (113 activos + 2 archivados) | `anexos/ANEXO-XIV-catalogo-artefactos/catalogo.md` |
+| XV | 17 muestras de artefactos para imprimir o citar | `anexos/ANEXO-XV-muestras-artefactos/README.md` |
+| XVI | Guía de figuras 4–14 y fragmentos listos para capturar | `anexos/ANEXO-XVI-guia-figuras/FIGURAS.md` |
+
+> El índice completo, las convenciones y las notas de conteo están en `anexos/README.md`. Las imágenes de los anexos VI y VII están pendientes; no se inventaron ni se sustituyeron por capturas del prototipo legacy.
 
 ---
 
@@ -604,7 +656,11 @@ validation_status: pending_approval
 - `CAMBIO-DISENO-003`–`006` no están aprobados; `004`, `005` y `006` no se enviaron a Figma Make ni se aplicaron al prototipo.
 - `ANALISIS-PROTO-001` está completo pero pendiente de aprobación; `MAPA-NAVEGACION-001` sigue propuesto y no verificado contra el prototipo.
 - `PLAN-PRUEBA-001` no cubre el flujo `P-00–P-06`; `PLAN-PRUEBA-002` se prepara después de la aprobación y del prototipo actualizado.
-- Los archivos crudos VTT/TXT y los artefactos archivados `VDIR-001`/`MOOD-001` no están en este repositorio. Las referencias del frontmatter son de procedencia.
+- Los archivos crudos VTT/TXT no se distribuyen; las referencias del frontmatter son de procedencia. Los artefactos archivados `VDIR-001` y `MOOD-001` sí se conservan en `anexos/ANEXO-XIV-catalogo-artefactos/archivados/`.
+- Los anexos I–XII y XIII son copias literales del framework al 2026-12-10. Si el framework cambia, deben regenerarse y actualizar `anexos/manifiesto.json`.
+- Los anexos VI (Excalidraw) y VII (Figma Design) están pendientes de imágenes o enlace. No se sustituyeron por capturas del prototipo legacy.
+- La configuración real tiene **21 skills**; el texto de conclusiones dice 20. La diferencia es `forms-exporter`, una skill opcional. El Anexo XIII documenta ambas lecturas.
+- El texto usa **dos veces “Figura 13”**. El Anexo XVI propone renumerar la segunda como Figura 14 y la fotografía de la sesión como Figura 15.
 
 ---
 
@@ -622,7 +678,16 @@ Flujo recomendado:
 2. Ejecutar los comandos del ciclo (`/dcu-plan`, `/dcu-status`, `/dcu-validate`, `/dcu-reporte`).
 3. Revisar y aprobar los artefactos con el PO.
 4. Copiar a este repositorio solo los artefactos y la trazabilidad actualizados.
-5. Hacer commit y push.
+5. Si cambió un agente, skill o comando, actualizar `anexos/ANEXO-XIII-catalogo-configuracion/` y las copias citadas en los anexos I–XII.
+6. Regenerar el catálogo y el manifiesto:
+
+```bash
+node anexos/_scripts/generar-catalogo.mjs
+node anexos/_scripts/generar-catalogo-configuracion.mjs
+SOURCE_COMMIT=$(git -C "../Empatiaq KOSMO Lite" rev-parse HEAD) node anexos/_scripts/generar-manifiesto.mjs
+```
+
+7. Hacer commit y push.
 
 Comandos de referencia:
 
@@ -648,4 +713,10 @@ Comandos de referencia:
 - `_contracts/metadata-common.md` — Metadatos comunes.
 - `_contracts/approval.md` — Reglas de aprobación y compuertas.
 - `_traceability/matriz-trazabilidad.md` — Matriz legible de vínculos.
+- `anexos/README.md` — Índice de los anexos I–XVI y convenciones de cita.
+- `anexos/manifiesto.json` — Hashes SHA-256 de las copias publicadas.
+- `anexos/ANEXO-XIII-catalogo-configuracion/README.md` — 7 agentes, 21 skills, 15 comandos y `opencode.json`.
+- `anexos/ANEXO-XIV-catalogo-artefactos/catalogo.md` — Catálogo de los 115 artefactos.
+- `anexos/ANEXO-XV-muestras-artefactos/README.md` — 17 muestras para imprimir o citar.
+- `anexos/ANEXO-XVI-guia-figuras/FIGURAS.md` — Fragmentos y guía de captura de las figuras 4–14.
 - `docs/flujo-dcu.md` — Flujo canónico completo, en el repositorio de Empatiaq (no incluido aquí).
