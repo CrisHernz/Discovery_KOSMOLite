@@ -1,0 +1,10 @@
+{
+  "description": "Transform vague business ideas into clear, actionable software specifications for non-programmers, empowering users to create functional digital solutions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

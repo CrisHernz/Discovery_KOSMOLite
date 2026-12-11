@@ -1,0 +1,30 @@
+.figma/
+  make/
+    analyze-routes
+    deploy
+    deploy-preview
+    dev
+    dev.json
+    format
+    install
+    langserver
+    site.json
+.gitattributes
+.gitignore
+.mise.toml
+AGENTS.md
+CLAUDE.md
+docs/
+  flujo-etapas-1-2-kosmo.md
+index.html
+package.json
+pnpm-lock.yaml
+public/
+  favicon.svg
+src/
+  App.tsx
+  index.css
+  main.tsx
+  vite-env.d.ts
+tsconfig.json
+vite.config.ts

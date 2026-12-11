@@ -1,0 +1,18 @@
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencias y entorno
+node_modules/
+.env
+.env.*
+
+# Este repositorio contiene solo artefactos del ciclo DCU.
+# El framework, las plantillas, la documentación de tesis y la bitacora
+# se mantienen fuera de este repositorio.
+/.opencode/
+/templates/
+/docs/
+/opencode.json
+/08-bitacora/

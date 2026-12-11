@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "project_id": "PROYECTO-001",
+  "iteration_active": "ITERACION-005",
+  "current_stage": "design",
+  "last_updated": "2026-11-11T00:00:00Z",
+  "next_action": "Confirmar si la app de barbería es solo el ejemplo de P-06 o el producto completo a prototipar; aprobar CAMBIO-DISENO-006 v0.1.0, CAMBIO-DISENO-004 v0.6.0, CAMBIO-DISENO-005 v0.4.0 e INSTRUCCION-PROTO-004 v0.1.0; reejecutar el validador; exportar PROTOTIPO-002, ejecutar ANALISIS-PROTO-002 y reconciliar MAPA-NAVEGACION-001 v1.3.0; preparar PLAN-PRUEBA-002 solo después.",
+  "counters": {
+    "artifacts_total": 115,
+    "artifacts_approved": 0,
+    "artifacts_pending": 0,
+    "artifacts_review_required": 0,
+    "links_total": 294
+  },
+  "active_artifacts": {
+    "brief": "OBJETIVO-001",
+    "research_plan": "PLAN-INVESTIGACION-002",
+    "interview_guide": "GUIA-ENTREVISTA-002",
+    "interview": "ENTREVISTA-002",
+    "discovery_interview": "ENTREVISTA-001",
+    "validation_transcript": "ENTREVISTA-002-transcripcion",
+    "validation_analysis": "ENTREVISTA-002-analisis",
+    "persona": "PERSONA-001",
+    "journey_map": "JOURNEY-001",
+    "story_map": "STORY-MAP-001",
+    "mvp": "MVP",
+    "visual_foundations": "FUNDAMENTOS-001",
+    "screen_description": "PANTALLAS-001",
+    "navigation_map": "MAPA-NAVEGACION-001",
+    "figma_make_instruction": "INSTRUCCION-PROTO-004",
+    "prototype_record": "PROTOTIPO-001",
+    "prototype_context": "ANALISIS-PROTO-001",
+    "usability_test_plan": "PLAN-PRUEBA-001",
+    "usability_session": "SESION-PRUEBA-001",
+    "usability_transcript": "SESION-PRUEBA-001-transcripcion",
+    "usability_analysis": "SESION-PRUEBA-001-analisis",
+    "usability_tasks": [
+      "TAREA-PRUEBA-007",
+      "TAREA-PRUEBA-008",
+      "TAREA-PRUEBA-009",
+      "TAREA-PRUEBA-010",
+      "TAREA-PRUEBA-011",
+      "TAREA-PRUEBA-012"
+    ],
+    "usability_findings": [
+      "HALLAZGO-006",
+      "HALLAZGO-007",
+      "HALLAZGO-008",
+      "HALLAZGO-009"
+    ],
+    "usability_recommendations": [
+      "RECOMENDACION-001",
+      "RECOMENDACION-002",
+      "RECOMENDACION-003",
+      "RECOMENDACION-004"
+    ],
+    "scope_feedback": "FUENTE-001",
+    "iteration": "ITERACION-005",
+    "insight_follow_up": "INSIGHT-002",
+    "scope_insight": "INSIGHT-003",
+    "need_follow_up": "NECESIDAD-003",
+    "opportunity_follow_up": "OPORTUNIDAD-001",
+    "design_change": "CAMBIO-DISENO-004",
+    "benchmarking_source": "FUENTE-002",
+    "po_observation": "FUENTE-003",
+    "requirements_research": "FUENTE-004",
+    "brief_requirements_insight": "INSIGHT-004",
+    "brief_requirements_need": "NECESIDAD-004",
+    "brief_requirements_opportunity": "OPORTUNIDAD-002",
+    "legacy_figma_make_instruction": "INSTRUCCION-PROTO-002",
+    "spec_framework_source": "FUENTE-005",
+    "po_sdd_answers": "FUENTE-006",
+    "design_change_roadmap": "CAMBIO-DISENO-005",
+    "design_change_consolidation": "CAMBIO-DISENO-006",
+    "figma_make_update_instruction": "INSTRUCCION-PROTO-004",
+    "legacy_figma_make_update_instruction": "INSTRUCCION-PROTO-003"
+  },
+  "stage_status": {
+    "planning": "completed",
+    "research": "in_progress",
+    "analysis": "in_progress",
+    "design": "in_progress",
+    "evaluation": "in_progress",
+    "iteration": "in_progress"
+  },
+  "product_iterations": {
+    "1": "closed_as_evidence_base",
+    "2": "in_progress",
+    "3": "not_started"
+  }
+}

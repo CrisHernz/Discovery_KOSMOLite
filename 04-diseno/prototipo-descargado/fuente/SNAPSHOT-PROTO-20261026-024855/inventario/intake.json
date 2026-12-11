@@ -1,0 +1,18 @@
+{
+  "snapshot_id": "SNAPSHOT-PROTO-20261026-024855",
+  "source_reference": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\opencode\\Prototipo web de KOSMO.zip",
+  "source_hash": "3243ec74a41c5ee052d3bb2edf84ee8ca7ec261a623124209fe02c05c48192fc",
+  "content_hash": "85baf246839533a9251a67f8153fe206e27d05f54b432591e38720c249f8619f",
+  "captured_at": "2026-10-26T02:48:55.598Z",
+  "files": 25,
+  "bytes": 290311,
+  "candidate_counts": {
+    "screens": 1,
+    "navigation": 0,
+    "components": 1,
+    "layouts": 0,
+    "routes": 0
+  },
+  "declared_routes": 0,
+  "status": "ready_for_analysis"
+}
