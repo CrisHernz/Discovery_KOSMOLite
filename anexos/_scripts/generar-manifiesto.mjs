@@ -33,68 +33,75 @@ function add(entries, entry) {
 
 const entries = [];
 
-// Anexos I–XII: copias citadas en el documento.
+// Anexos I–XIX: copias individuales de los 6 agentes y las 11 skills descritas en el documento.
 const cited = [
-  ["ANEXO-I", "anexos/ANEXO-I-context-elicitation/SKILL.md", ".opencode/skills/context-elicitation/SKILL.md"],
-  ["ANEXO-II", "anexos/ANEXO-II-affinity-diagram/SKILL.md", ".opencode/skills/affinity-diagram/SKILL.md"],
-  ["ANEXO-III", "anexos/ANEXO-III-persona-profile/SKILL.md", ".opencode/skills/persona-profile/SKILL.md"],
-  ["ANEXO-IV", "anexos/ANEXO-IV-story-map/SKILL.md", ".opencode/skills/story-map/SKILL.md"],
-  ["ANEXO-V", "anexos/ANEXO-V-figma-context/SKILL.md", ".opencode/skills/figma-context/SKILL.md"],
-  ["ANEXO-VIII", "anexos/ANEXO-VIII-design-walkthrough/SKILL.md", ".opencode/skills/design-walkthrough/SKILL.md"],
-  ["ANEXO-IX", "anexos/ANEXO-IX-navigation-map/SKILL.md", ".opencode/skills/navigation-map/SKILL.md"],
-  ["ANEXO-X", "anexos/ANEXO-X-usability-testing/SKILL.md", ".opencode/skills/usability-testing/SKILL.md"],
-  ["ANEXO-XI", "anexos/ANEXO-XI-test-transcript-analyzer/SKILL.md", ".opencode/skills/test-transcript-analyzer/SKILL.md"],
-  ["ANEXO-XII", "anexos/ANEXO-XII-orquestador-dcu/AGENTE.md", ".opencode/agents/orquestador-dcu.md"],
+  ["ANEXO-I", "anexos/ANEXO-I-agente-elicitador/AGENTE.md", ".opencode/agents/elicitador.md"],
+  ["ANEXO-II", "anexos/ANEXO-II-context-elicitation/SKILL.md", ".opencode/skills/context-elicitation/SKILL.md"],
+  ["ANEXO-III", "anexos/ANEXO-III-agente-investigador/AGENTE.md", ".opencode/agents/investigador.md"],
+  ["ANEXO-IV", "anexos/ANEXO-IV-transcript-processor/SKILL.md", ".opencode/skills/transcript-processor/SKILL.md"],
+  ["ANEXO-V", "anexos/ANEXO-V-agente-analista/AGENTE.md", ".opencode/agents/analista.md"],
+  ["ANEXO-VI", "anexos/ANEXO-VI-affinity-diagram/SKILL.md", ".opencode/skills/affinity-diagram/SKILL.md"],
+  ["ANEXO-VII", "anexos/ANEXO-VII-persona-profile/SKILL.md", ".opencode/skills/persona-profile/SKILL.md"],
+  ["ANEXO-VIII", "anexos/ANEXO-VIII-journey-map/SKILL.md", ".opencode/skills/journey-map/SKILL.md"],
+  ["ANEXO-IX", "anexos/ANEXO-IX-story-map/SKILL.md", ".opencode/skills/story-map/SKILL.md"],
+  ["ANEXO-X", "anexos/ANEXO-X-agente-diseniador/AGENTE.md", ".opencode/agents/diseniador.md"],
+  ["ANEXO-XI", "anexos/ANEXO-XI-figma-context/SKILL.md", ".opencode/skills/figma-context/SKILL.md"],
+  ["ANEXO-XIV", "anexos/ANEXO-XIV-design-walkthrough/SKILL.md", ".opencode/skills/design-walkthrough/SKILL.md"],
+  ["ANEXO-XV", "anexos/ANEXO-XV-navigation-map/SKILL.md", ".opencode/skills/navigation-map/SKILL.md"],
+  ["ANEXO-XVI", "anexos/ANEXO-XVI-agente-evaluador/AGENTE.md", ".opencode/agents/evaluador.md"],
+  ["ANEXO-XVII", "anexos/ANEXO-XVII-usability-testing/SKILL.md", ".opencode/skills/usability-testing/SKILL.md"],
+  ["ANEXO-XVIII", "anexos/ANEXO-XVIII-test-transcript-analyzer/SKILL.md", ".opencode/skills/test-transcript-analyzer/SKILL.md"],
+  ["ANEXO-XIX", "anexos/ANEXO-XIX-orquestador-dcu/AGENTE.md", ".opencode/agents/orquestador-dcu.md"],
 ];
 for (const [annex, dest, source] of cited) add(entries, { annex, dest, source, kind: "config" });
 
-// Anexo XIII: configuración completa.
-for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XIII-catalogo-configuracion", "agentes"))) {
+// Anexo XX: configuración completa.
+for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XX-catalogo-configuracion", "agentes"))) {
   if (!file.endsWith(".md")) continue;
   add(entries, {
-    annex: "ANEXO-XIII",
-    dest: `anexos/ANEXO-XIII-catalogo-configuracion/agentes/${file}`,
+    annex: "ANEXO-XX",
+    dest: `anexos/ANEXO-XX-catalogo-configuracion/agentes/${file}`,
     source: `.opencode/agents/${file}`,
     kind: "config",
   });
 }
-for (const dir of fs.readdirSync(path.join(ANNEX, "ANEXO-XIII-catalogo-configuracion", "skills"), { withFileTypes: true })) {
+for (const dir of fs.readdirSync(path.join(ANNEX, "ANEXO-XX-catalogo-configuracion", "skills"), { withFileTypes: true })) {
   if (!dir.isDirectory()) continue;
   add(entries, {
-    annex: "ANEXO-XIII",
-    dest: `anexos/ANEXO-XIII-catalogo-configuracion/skills/${dir.name}/SKILL.md`,
+    annex: "ANEXO-XX",
+    dest: `anexos/ANEXO-XX-catalogo-configuracion/skills/${dir.name}/SKILL.md`,
     source: `.opencode/skills/${dir.name}/SKILL.md`,
     kind: "config",
   });
 }
-for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XIII-catalogo-configuracion", "comandos"))) {
+for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XX-catalogo-configuracion", "comandos"))) {
   if (!file.endsWith(".md")) continue;
   add(entries, {
-    annex: "ANEXO-XIII",
-    dest: `anexos/ANEXO-XIII-catalogo-configuracion/comandos/${file}`,
+    annex: "ANEXO-XX",
+    dest: `anexos/ANEXO-XX-catalogo-configuracion/comandos/${file}`,
     source: `.opencode/commands/${file}`,
     kind: "config",
   });
 }
 add(entries, {
-  annex: "ANEXO-XIII",
-  dest: "anexos/ANEXO-XIII-catalogo-configuracion/opencode.json",
+  annex: "ANEXO-XX",
+  dest: "anexos/ANEXO-XX-catalogo-configuracion/opencode.json",
   source: "opencode.json",
   kind: "config",
 });
 
-// Anexo XIV: artefactos archivados.
-for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XIV-catalogo-artefactos", "archivados"))) {
+// Anexo XXI: artefactos archivados.
+for (const file of fs.readdirSync(path.join(ANNEX, "ANEXO-XXI-catalogo-artefactos", "archivados"))) {
   if (!file.endsWith(".md")) continue;
   add(entries, {
-    annex: "ANEXO-XIV",
-    dest: `anexos/ANEXO-XIV-catalogo-artefactos/archivados/${file}`,
+    annex: "ANEXO-XXI",
+    dest: `anexos/ANEXO-XXI-catalogo-artefactos/archivados/${file}`,
     source: `08-bitacora/archivo-diseno-2026-10-25/${file}`,
     kind: "archived_artifact",
   });
 }
 
-// Anexo XV: muestras.
+// Anexo XXII: muestras.
 const samples = [
   ["01-OBJETIVO-001-brief-inicial.md", "01-planificacion/brief-inicial.md"],
   ["02-EVIDENCIA-017.md", "02-investigacion/analisis/evidencias/EVIDENCIA-017.md"],
@@ -115,15 +122,15 @@ const samples = [
 ];
 for (const [destFile, source] of samples) {
   add(entries, {
-    annex: "ANEXO-XV",
-    dest: `anexos/ANEXO-XV-muestras-artefactos/${destFile}`,
+    annex: "ANEXO-XXII",
+    dest: `anexos/ANEXO-XXII-muestras-artefactos/${destFile}`,
     source,
     kind: "sample",
   });
 }
 add(entries, {
-  annex: "ANEXO-XV",
-  dest: "anexos/ANEXO-XV-muestras-artefactos/11-PANTALLAS-001-extracto.md",
+  annex: "ANEXO-XXII",
+  dest: "anexos/ANEXO-XXII-muestras-artefactos/11-PANTALLAS-001-extracto.md",
   source: "04-diseno/pantallas/PANTALLAS-001.md",
   source_range: "1137-1318",
   kind: "extract",
@@ -133,7 +140,7 @@ const counts = {};
 for (const e of entries) counts[e.annex] = (counts[e.annex] ?? 0) + 1;
 
 const manifest = {
-  version: "1.0.0",
+  version: "2.0.0",
   generated_at: "2026-12-10",
   source_workspace: "Empatiaq KOSMO Lite",
   source_commit: process.env.SOURCE_COMMIT ?? null,

@@ -1,4 +1,4 @@
-// Genera el catálogo de artefactos del Anexo XIV.
+// Genera el catálogo de artefactos del Anexo XXI.
 // Uso: node anexos/_scripts/generar-catalogo.mjs
 // Requiere ejecutarse desde la raíz del repositorio.
 
@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const ANNEX_DIR = path.join(ROOT, "anexos", "ANEXO-XIV-catalogo-artefactos");
+const ANNEX_DIR = path.join(ROOT, "anexos", "ANEXO-XXI-catalogo-artefactos");
 const STAGES = [
   { dir: "01-planificacion", label: "01 · Planificación" },
   { dir: "02-investigacion", label: "02 · Investigación" },
@@ -96,7 +96,7 @@ for (const file of fs.readdirSync(path.join(ANNEX_DIR, "archivados"))) {
     type: fm.artifact_type ?? "—",
     version: fm.version ?? "—",
     status: fm.status ?? "archived",
-    path: "anexos/ANEXO-XIV-catalogo-artefactos/archivados/" + file,
+    path: "anexos/ANEXO-XXI-catalogo-artefactos/archivados/" + file,
     link: "archivados/" + file,
     archived: true,
   });
@@ -113,7 +113,7 @@ const statusCounts = {};
 for (const r of rows) statusCounts[r.status] = (statusCounts[r.status] ?? 0) + 1;
 
 const lines = [];
-lines.push("# Catálogo de artefactos — Anexo XIV");
+lines.push("# Catálogo de artefactos — Anexo XXI");
 lines.push("");
 lines.push("> Generado automáticamente por `anexos/_scripts/generar-catalogo.mjs` el 2026-12-10.");
 lines.push("> No editar a mano: si cambia un artefacto, vuelve a ejecutar el script.");
@@ -140,7 +140,7 @@ for (const r of rows) {
 lines.push("");
 lines.push("## Notas");
 lines.push("");
-lines.push("- Los dos artefactos archivados (`VDIR-001`, `MOOD-001`) se conservan en `anexos/ANEXO-XIV-catalogo-artefactos/archivados/`. No forman parte de la cadena activa ni de `vinculos.json`, pero se incluyen para que el total coincida con los 115 artefactos del proyecto.");
+lines.push("- Los dos artefactos archivados (`VDIR-001`, `MOOD-001`) se conservan en `anexos/ANEXO-XXI-catalogo-artefactos/archivados/`. No forman parte de la cadena activa ni de `vinculos.json`, pero se incluyen para que el total coincida con los 115 artefactos del proyecto.");
 lines.push("- `06-iteracion/requisitos-edicion-hibrida.md` es un documento de trabajo sin `artifact_id`; no se cuenta en el catálogo.");
 lines.push("- Los archivos `_manifest.md`, `LEEME.md`, `README.md` y los del snapshot del prototipo no son artefactos de usuario y no se listan.");
 lines.push("");

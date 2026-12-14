@@ -1,11 +1,11 @@
-// Genera el README del Anexo XIII con el catálogo de agentes, skills y comandos.
+// Genera el README del Anexo XX con el catálogo de agentes, skills y comandos.
 // Uso: node anexos/_scripts/generar-catalogo-configuracion.mjs
 
 import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const BASE = path.join(ROOT, "anexos", "ANEXO-XIII-catalogo-configuracion");
+const BASE = path.join(ROOT, "anexos", "ANEXO-XX-catalogo-configuracion");
 
 const stageLabel = {
   planning: "01 · Planificación",
@@ -16,15 +16,31 @@ const stageLabel = {
   coordination: "Coordinación",
 };
 
+// Los 7 agentes se documentan aquí; 6 tienen además anexo individual I–XIX.
 const agents = [
-  ["elicitador", "01 · Planificación", "Obtener objetivo, contexto y documentación inicial; marcar supuestos.", false],
-  ["planificador", "01 · Planificación", "Convertir el objetivo en preguntas y plan de investigación.", false],
-  ["investigador", "02 · Investigación", "Gestionar fuentes, participantes, entrevistas, transcripciones, evidencias y hallazgos.", false],
-  ["analista", "03 · Análisis", "Producir insights, necesidades, personas, journeys, oportunidades, story maps y MVP.", false],
-  ["diseniador", "04 · Diseño", "Producir fundamentos, pantallas, mapa navegacional, prompt maestro, DICTADO-DISENO y, en legado, snapshot y análisis.", false],
-  ["evaluador", "05 · Evaluación", "Diseñar y registrar pruebas, evaluar heurísticamente y emitir recomendaciones.", false],
-  ["orquestador-dcu", "Coordinación", "Coordinar estados, dependencias, compuertas, trazabilidad e iteraciones.", true],
+  ["elicitador", "01 · Planificación", "Obtener objetivo, contexto y documentación inicial; marcar supuestos.", "I"],
+  ["planificador", "01 · Planificación", "Convertir el objetivo en preguntas y plan de investigación.", null],
+  ["investigador", "02 · Investigación", "Gestionar fuentes, participantes, entrevistas, transcripciones, evidencias y hallazgos.", "III"],
+  ["analista", "03 · Análisis", "Producir insights, necesidades, personas, journeys, oportunidades, story maps y MVP.", "V"],
+  ["diseniador", "04 · Diseño", "Producir fundamentos, pantallas, mapa navegacional, prompt maestro, DICTADO-DISENO y, en legado, snapshot y análisis.", "X"],
+  ["evaluador", "05 · Evaluación", "Diseñar y registrar pruebas, evaluar heurísticamente y emitir recomendaciones.", "XVI"],
+  ["orquestador-dcu", "Coordinación", "Coordinar estados, dependencias, compuertas, trazabilidad e iteraciones.", "XIX"],
 ];
+
+// Las 11 skills citadas o descritas en el documento tienen anexo individual.
+const skillAnnex = {
+  "context-elicitation": "II",
+  "transcript-processor": "IV",
+  "affinity-diagram": "VI",
+  "persona-profile": "VII",
+  "journey-map": "VIII",
+  "story-map": "IX",
+  "figma-context": "XI",
+  "design-walkthrough": "XIV",
+  "navigation-map": "XV",
+  "usability-testing": "XVII",
+  "test-transcript-analyzer": "XVIII",
+};
 
 const skillPurpose = {
   "context-elicitation": "Extraer contexto en cinco dimensiones y generar preguntas para el PO.",
@@ -50,20 +66,6 @@ const skillPurpose = {
   "heuristic-evaluation": "Evaluar contra heurísticas de Nielsen y WCAG 2.2 AA.",
 };
 
-const citedSkills = new Set([
-  "context-elicitation",
-  "affinity-diagram",
-  "persona-profile",
-  "story-map",
-  "figma-context",
-  "design-walkthrough",
-  "navigation-map",
-  "usability-testing",
-  "test-transcript-analyzer",
-]);
-
-const citedAgents = new Set(["orquestador-dcu"]);
-
 function readSkill(dir) {
   const text = fs.readFileSync(path.join(BASE, "skills", dir, "SKILL.md"), "utf8");
   const stage = (text.match(/framework_stage:\s*([A-Za-z_]+)/) ?? [])[1] ?? "";
@@ -72,7 +74,7 @@ function readSkill(dir) {
     stage: stageLabel[stage] ?? stage,
     purpose: skillPurpose[dir] ?? "—",
     file: `skills/${dir}/SKILL.md`,
-    cited: citedSkills.has(dir),
+    annex: skillAnnex[dir] ?? null,
   };
 }
 
@@ -83,39 +85,45 @@ function readCommand(file) {
   return { name: file.replace(/\.md$/, ""), description, agent, file: `comandos/${file}` };
 }
 
+const romanOrder = ["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX"];
 const skillFiles = fs.readdirSync(path.join(BASE, "skills"), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort();
-const skills = skillFiles.map(readSkill);
+const skills = skillFiles.map(readSkill).sort((a, b) => {
+  if (a.annex && b.annex) return romanOrder.indexOf(a.annex) - romanOrder.indexOf(b.annex);
+  if (a.annex) return -1;
+  if (b.annex) return 1;
+  return a.name.localeCompare(b.name);
+});
 const commandFiles = fs.readdirSync(path.join(BASE, "comandos")).filter((f) => f.endsWith(".md")).sort();
 const commands = commandFiles.map(readCommand);
 
 const lines = [];
-lines.push("# Anexo XIII — Catálogo de configuración completa");
+lines.push("# Anexo XX — Catálogo de configuración completa");
 lines.push("");
-lines.push("> Copia literal del framework en la fecha de corte (2026-12-10). Reúne los **7 agentes**, las **21 skills**, los **15 comandos** y el archivo `opencode.json`. Los anexos I–XII son las copias citadas en el documento; este anexo las reúne todas para que la configuración sea reproducible.");
+lines.push("> Copia literal del framework en la fecha de corte (2026-12-10). Reúne los **7 agentes**, las **21 skills**, los **15 comandos** y el archivo `opencode.json`. Los anexos I–XIX incluyen las copias individuales de 6 agentes y de las 11 skills descritas en el documento, además de los 2 anexos gráficos; este anexo reúne todos los agentes y todas las skills, incluidas las 10 restantes, para que la configuración sea reproducible.");
 lines.push("");
 lines.push("## Resumen");
 lines.push("");
 lines.push("| Componente | Cantidad | Nota |");
 lines.push("|---|---:|---|");
-lines.push("| Agentes | 7 | 6 subagentes + 1 orquestador |");
-lines.push("| Skills | 21 | 20 del flujo metodológico + `forms-exporter` (opcional) |");
+lines.push("| Agentes | 7 | 6 con anexo individual + 1 solo en este catálogo (`@planificador`) |");
+lines.push("| Skills | 21 | 11 con anexo individual + 10 solo en este catálogo (incluye `forms-exporter`, opcional) |");
 lines.push("| Comandos | 15 | Puntos de entrada `/...` |");
 lines.push("| Configuración | 1 | `opencode.json` con permisos y modo de los agentes |");
 lines.push("");
 lines.push("## Agentes");
 lines.push("");
-lines.push("| Agente | Etapa | Propósito | Archivo | ¿Citado en I–XII? |");
+lines.push("| Agente | Etapa | Propósito | Archivo | Anexo individual |");
 lines.push("|---|---|---|---|---|");
-for (const [name, stage, purpose, cited] of agents) {
-  lines.push(`| \`@${name}\` | ${stage} | ${purpose} | [\`agentes/${name}.md\`](agentes/${name}.md) | ${cited ? "Sí (Anexo XII)" : "No"} |`);
+for (const [name, stage, purpose, annex] of agents) {
+  lines.push(`| \`@${name}\` | ${stage} | ${purpose} | [\`agentes/${name}.md\`](agentes/${name}.md) | ${annex ? `Anexo ${annex}` : "— (solo catálogo)"} |`);
 }
 lines.push("");
 lines.push("## Skills");
 lines.push("");
-lines.push("| Skill | Etapa | Propósito | Archivo | ¿Citada en I–XII? |");
+lines.push("| Skill | Etapa | Propósito | Archivo | Anexo individual |");
 lines.push("|---|---|---|---|---|");
 for (const s of skills) {
-  lines.push(`| \`${s.name}\` | ${s.stage} | ${s.purpose} | [\`${s.file}\`](${s.file}) | ${s.cited ? "Sí" : "No"} |`);
+  lines.push(`| \`${s.name}\` | ${s.stage} | ${s.purpose} | [\`${s.file}\`](${s.file}) | ${s.annex ? `Anexo ${s.annex}` : "— (solo catálogo)"} |`);
 }
 lines.push("");
 lines.push("## Comandos");
@@ -141,7 +149,7 @@ lines.push("2. Escribir **“20 skills del flujo metodológico”** y aclarar qu
 lines.push("");
 lines.push("## Integridad");
 lines.push("");
-lines.push("Los hashes SHA-256 de los 44 archivos de configuración están en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Para verificar:");
+lines.push("Los hashes SHA-256 de los 44 archivos de configuración están en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Las copias individuales de los anexos I–XIX también tienen su propio hash. Para verificar:");
 lines.push("");
 lines.push("```bash");
 lines.push("sha256sum -c anexos/SHA256SUMS");
@@ -151,4 +159,4 @@ lines.push("> No editar las copias. Si el framework cambia, vuelve a copiar los 
 lines.push("");
 
 fs.writeFileSync(path.join(BASE, "README.md"), lines.join("\n"), "utf8");
-console.log(`Anexo XIII: ${agents.length} agentes, ${skills.length} skills, ${commands.length} comandos.`);
+console.log(`Anexo XX: ${agents.length} agentes, ${skills.length} skills, ${commands.length} comandos.`);
