@@ -62,8 +62,7 @@ Si el documento final exige una tabla impresa, se puede incluir `catalogo.md` co
 
 - `06-iteracion/requisitos-edicion-hibrida.md` es un documento de trabajo sin `artifact_id`; no se cuenta en el catálogo.
 - Los archivos `_manifest.md`, `README.md`, `LEEME.md` y los del snapshot del prototipo no son artefactos de usuario y no se listan.
-- El catálogo se genera con `node anexos/_scripts/generar-catalogo.mjs`. Si cambia un artefacto, vuelve a ejecutar el script.
 
 ## Integridad
 
-Los hashes de los dos artefactos archivados están en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Los artefactos activos se conservan en sus rutas originales y no se copian en este anexo.
+Los dos artefactos archivados se conservan aquí como copia literal. Los artefactos activos permanecen en sus rutas originales y no se copian en este anexo.

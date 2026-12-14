@@ -1,7 +1,6 @@
 # Catálogo de artefactos — Anexo XXI
 
-> Generado automáticamente por `anexos/_scripts/generar-catalogo.mjs` el 2026-12-10.
-> No editar a mano: si cambia un artefacto, vuelve a ejecutar el script.
+> Catálogo generado a partir de los artefactos del repositorio el 2026-12-10.
 
 ## Resumen
 

@@ -51,8 +51,4 @@ Opciones de cita:
 
 ## Integridad
 
-Los hashes de las 17 muestras están en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Para verificar:
-
-```bash
-sha256sum -c anexos/SHA256SUMS
-```
+Las 17 muestras son copias literales de los artefactos originales.

@@ -25,10 +25,4 @@ Se cita en la Actividad 1, al presentar el rol que estructura el problema y prot
 
 ## Integridad
 
-El hash SHA-256 de esta copia está en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Para verificar desde la raíz del repositorio:
-
-```bash
-sha256sum -c anexos/SHA256SUMS
-```
-
-> No editar esta copia. Si el framework cambia, vuelve a copiar el archivo y regenera el manifiesto con `node anexos/_scripts/generar-manifiesto.mjs`.
+Esta copia es literal y no se edita. Si el framework cambia, vuelve a copiar el archivo fuente.

@@ -61,6 +61,4 @@ imagenes/
 
 ## Integridad
 
-Este anexo es gráfico y no tiene archivos con hash en esta versión. Cuando se incorporen las imágenes o el enlace, se agregan al manifiesto y a `SHA256SUMS`.
-
-> No editar esta copia. Si el framework cambia, vuelve a copiar el archivo y regenera el manifiesto con `node anexos/_scripts/generar-manifiesto.mjs`.
+Este anexo es gráfico y no contiene archivos con hash en esta versión. Cuando se incorporen las imágenes o el enlace, se agregan a este anexo.

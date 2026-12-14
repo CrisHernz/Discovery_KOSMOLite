@@ -1,6 +1,6 @@
 # Figuras 4–14 — Fragmentos listos para capturar
 
-> Copia literal de los fragmentos citados en el capítulo. Las líneas corresponden a la versión publicada en este repositorio el 2026-12-10. Si un archivo cambia, actualiza la línea y el hash en `anexos/manifiesto.json`.
+> Copia literal de los fragmentos citados en el capítulo. Las líneas corresponden a la versión publicada en este repositorio el 2026-12-10. Si un archivo cambia, actualiza la línea correspondiente.
 
 ---
 
@@ -204,4 +204,4 @@ Si falta una entrada, no inventar rutas. Registrar la ausencia y mantener el map
 | 14 | XIII | `ANEXO-XIII-prototipo-figma/` | — | Pendiente de imagen |
 | 13 duplicada | XVIII | `ANEXO-XVIII-test-transcript-analyzer/SKILL.md` | 146–148 | Renumerar como 15 |
 
-> Las líneas pueden desplazarse si se edita el archivo. La copia publicada en el anexo es la referencia estable; el hash está en `anexos/manifiesto.json`.
+> Las líneas pueden desplazarse si se edita el archivo. La copia publicada en el anexo es la referencia estable.

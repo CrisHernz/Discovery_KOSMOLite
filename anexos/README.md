@@ -85,13 +85,13 @@ Los anexos **I–XIX** siguen el orden progresivo de aparición en el documento:
 
 ## Notas de contenido
 
-- **`@planificador` fuera de la secuencia.** No tiene anexo individual I–XIX porque el documento no lo cita como anexo. Su copia se conserva en `_archivo/ANEXO-planificador/` y su versión completa está dentro del Anexo XX (`agentes/planificador.md`).
+- **`@planificador` fuera de la secuencia.** No tiene anexo individual I–XIX porque el documento no lo cita como anexo. Su copia completa está dentro del Anexo XX (`agentes/planificador.md`).
 - **Anexos gráficos XII y XIII.** No contienen archivos con hash en esta versión. Sus `LEEME.md` describen qué imágenes o enlaces faltan; no se incluyeron imágenes inventadas ni capturas del prototipo legacy.
 - **Anexo XXIII.** Reúne la guía de figuras y capturas. Conserva dos documentos de apoyo (`README.md` y `FIGURAS.md`) y no copia imágenes.
 - **Sobre las “20 skills”.** El texto de conclusiones menciona 20 skills; la configuración real contiene 21. La diferencia es `forms-exporter`, una skill opcional que no forma parte del flujo mínimo.
 - **Sobre los “115 artefactos”.** El repositorio publica 113 artefactos activos; la tesis reporta 115 porque incluye `VDIR-001` y `MOOD-001`, archivados en la fecha de corte y conservados en `ANEXO-XXI-catalogo-artefactos/archivados/`.
 - **Sobre las figuras.** El texto contiene dos “Figura 13”: una para `usability-testing` (Anexo XVII) y otra para `test-transcript-analyzer` (Anexo XVIII). La guía del Anexo XXIII propone renumerar la segunda como Figura 15 y mantener la fotografía de la sesión como Figura 14.
 
-## Integridad
+## Origen de las copias
 
-Cada copia publicada tiene su hash SHA-256 registrado en [`manifiesto.json`](manifiesto.json) y en [`SHA256SUMS`](SHA256SUMS). El manifiesto resume el origen, la fecha de corte y el commit de cada archivo. Los scripts de generación que produjeron estos anexos se encuentran en [`_scripts/`](_scripts/) y no forman parte del cuerpo de la tesis.
+Cada anexo de contenido incluye un `LEEME.md` que identifica el archivo fuente, la etapa del flujo y el título asignado. Los anexos de reproducibilidad incluyen sus propios índices y catálogos. Las copias son literales: no se modifican ni se completan con datos que no existan en el repositorio de origen.

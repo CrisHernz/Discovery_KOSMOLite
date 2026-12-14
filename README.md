@@ -282,10 +282,6 @@ Discovery_KOSMOLite/
 │   └── requisitos-edicion-hibrida.md
 └── anexos/
     ├── README.md
-    ├── _manifiesto.md
-    ├── manifiesto.json
-    ├── SHA256SUMS
-    ├── _scripts/
     ├── ANEXO-I-agente-elicitador/
     │   ├── LEEME.md
     │   └── AGENTE.md
@@ -657,7 +653,7 @@ validation_status: pending_approval
 - `ANALISIS-PROTO-001` está completo pero pendiente de aprobación; `MAPA-NAVEGACION-001` sigue propuesto y no verificado contra el prototipo.
 - `PLAN-PRUEBA-001` no cubre el flujo `P-00–P-06`; `PLAN-PRUEBA-002` se prepara después de la aprobación y del prototipo actualizado.
 - Los archivos crudos VTT/TXT no se distribuyen; las referencias del frontmatter son de procedencia. Los artefactos archivados `VDIR-001` y `MOOD-001` sí se conservan en `anexos/ANEXO-XXI-catalogo-artefactos/archivados/`.
-- Los anexos I–XIX y XX son copias literales del framework al 2026-12-10. Si el framework cambia, deben regenerarse y actualizar `anexos/manifiesto.json`.
+- Los anexos I–XIX y XX son copias literales del framework al 2026-12-10. Si el framework cambia, deben volver a copiarse.
 - Los anexos XIII (Excalidraw) y XIV (Figma Design) están pendientes de imágenes o enlace. No se sustituyeron por capturas del prototipo legacy.
 - La configuración real tiene **21 skills**; el texto de conclusiones dice 20. La diferencia es `forms-exporter`, una skill opcional. El Anexo XX documenta ambas lecturas.
 - El texto usa **dos veces “Figura 13”**. El Anexo XXIII propone renumerar la segunda como Figura 15; la Figura 14 es la sesión de usabilidad.
@@ -679,16 +675,7 @@ Flujo recomendado:
 3. Revisar y aprobar los artefactos con el PO.
 4. Copiar a este repositorio solo los artefactos y la trazabilidad actualizados.
 5. Si cambió un agente, skill o comando, actualizar `anexos/ANEXO-XX-catalogo-configuracion/` y las copias citadas en los anexos I–XIX.
-6. Regenerar las portadas, el catálogo y el manifiesto:
-
-```bash
-node anexos/_scripts/generar-leemes.mjs
-node anexos/_scripts/generar-catalogo.mjs
-node anexos/_scripts/generar-catalogo-configuracion.mjs
-SOURCE_COMMIT=$(git -C "../Empatiaq KOSMO Lite" rev-parse HEAD) node anexos/_scripts/generar-manifiesto.mjs
-```
-
-7. Hacer commit y push.
+6. Hacer commit y push.
 
 Comandos de referencia:
 
@@ -714,9 +701,7 @@ Comandos de referencia:
 - `_contracts/metadata-common.md` — Metadatos comunes.
 - `_contracts/approval.md` — Reglas de aprobación y compuertas.
 - `_traceability/matriz-trazabilidad.md` — Matriz legible de vínculos.
-- `anexos/README.md` — Índice de los anexos I–XXIII y convenciones de cita.
-- `anexos/INDICE-TESIS.md` — Correspondencia entre `escrito.md`, los anexos y las figuras.
-- `anexos/manifiesto.json` — Hashes SHA-256 de las copias publicadas.
+- `anexos/README.md` — Índice y contenido de los anexos I–XXIII.
 - `anexos/ANEXO-XX-catalogo-configuracion/README.md` — 7 agentes, 21 skills, 15 comandos y `opencode.json`.
 - `anexos/ANEXO-XXI-catalogo-artefactos/catalogo.md` — Catálogo de los 115 artefactos.
 - `anexos/ANEXO-XXII-muestras-artefactos/README.md` — 17 muestras para imprimir o citar.

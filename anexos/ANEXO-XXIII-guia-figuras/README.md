@@ -61,4 +61,4 @@ La propuesta `docs/tesis-2.2-dcu-apoyado-ia-generativa.md` (en el workspace de E
 
 ## Integridad
 
-Los fragmentos completos están en [`FIGURAS.md`](FIGURAS.md), listos para copiar o capturar. Los archivos citados son copias literales; sus hashes están en `anexos/manifiesto.json`.
+Los fragmentos completos están en [`FIGURAS.md`](FIGURAS.md), listos para copiar o capturar. Los archivos citados son copias literales.

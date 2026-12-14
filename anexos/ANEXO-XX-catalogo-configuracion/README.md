@@ -84,10 +84,4 @@ El texto de conclusiones dice “20 skills”; la configuración real tiene **21
 
 ## Integridad
 
-Los hashes SHA-256 de los 44 archivos de configuración están en `anexos/manifiesto.json` y en `anexos/SHA256SUMS`. Las copias individuales de los anexos I–XIX también tienen su propio hash. Para verificar:
-
-```bash
-sha256sum -c anexos/SHA256SUMS
-```
-
-> No editar las copias. Si el framework cambia, vuelve a copiar los archivos y regenera el manifiesto.
+Las copias son literales y no se editan. Si el framework cambia, vuelve a copiar los archivos en este anexo.
