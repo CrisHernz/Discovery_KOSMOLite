@@ -1,12 +1,12 @@
 # Anexos — KOSMO Lite
 
-> Este directorio contiene los anexos citados en el documento y el paquete de reproducibilidad del flujo. Cada anexo de contenido es una **copia literal** de un archivo del repositorio o del framework, con su ruta de origen y su hash. No se inventan imágenes ni se editan las copias.
+> Este directorio reúne los anexos del documento de tesis y el paquete de reproducibilidad del flujo DCU. Los anexos **I–XIX** son copias literales de agentes, skills y evidencia gráfica; los anexos **XX–XXIII** contienen los catálogos, las muestras de artefactos y la guía de figuras.
 
-## Índice
+## Índice de contenido
 
-Los anexos **I–XIX** siguen el orden progresivo de aparición en `escrito.md`: agentes, skills y gráficos se intercalan según los encuentra el lector. Los anexos **XX–XXIII** son el paquete de reproducibilidad y se colocan al final.
+Los anexos **I–XIX** siguen el orden progresivo de aparición en el documento: agentes, skills y gráficos se intercalan según los encuentra el lector. Los anexos **XX–XXIII** forman el paquete de reproducibilidad y se ubican al final.
 
-| Anexo | Título | Tipo | Descripción | Entrada | Estado |
+| Anexo | Título | Tipo | Descripción | Contenido | Estado |
 |---|---|---|---|---|---|
 | [I](ANEXO-I-agente-elicitador/LEEME.md) | Agente `@elicitador` | Agente | Configuración del agente encargado de convertir un brief vago en un contexto estructurado, garantizando que no se asuman datos no validados. | `LEEME.md` · `AGENTE.md` | Copia literal |
 | [II](ANEXO-II-context-elicitation/LEEME.md) | Skill `context-elicitation` | Skill | Procedimiento que guía la entrevista inicial en cinco dimensiones para estructurar el contexto del proyecto. | `LEEME.md` · `SKILL.md` | Copia literal |
@@ -19,22 +19,22 @@ Los anexos **I–XIX** siguen el orden progresivo de aparición en `escrito.md`:
 | [IX](ANEXO-IX-story-map/LEEME.md) | Skill `story-map` | Skill | Procedimiento para desglosar el recorrido en historias de usuario y definir la línea de corte del MVP. | `LEEME.md` · `SKILL.md` | Copia literal |
 | [X](ANEXO-X-agente-diseniador/LEEME.md) | Agente `@diseniador` | Agente | Configuración del agente que genera la arquitectura de información y el prompt maestro, sin generar interfaces visuales. | `LEEME.md` · `AGENTE.md` | Copia literal |
 | [XI](ANEXO-XI-figma-context/LEEME.md) | Skill `figma-context` | Skill | Procedimiento para crear el prompt maestro de diseño, abstrayendo los requisitos sin usar vocabulario técnico de Atomic Design. | `LEEME.md` · `SKILL.md` | Copia literal |
-| [XII](ANEXO-XII-mockups-excalidraw/LEEME.md) | Mockups de baja fidelidad | Gráfico | Evidencia gráfica de los flujos y arquitectura del sistema validados en la herramienta Excalidraw. | `LEEME.md` | **Pendiente de imágenes** |
-| [XIII](ANEXO-XIII-prototipo-figma/LEEME.md) | Prototipo de alta fidelidad | Gráfico | Entregable principal del proyecto: el diseño visual construido en Figma Design aplicando la metodología de Atomic Design. | `LEEME.md` | **Pendiente de enlace/imágenes** |
+| [XII](ANEXO-XII-mockups-excalidraw/LEEME.md) | Mockups de baja fidelidad | Gráfico | Evidencia gráfica de los flujos y arquitectura del sistema validados en la herramienta Excalidraw. | `LEEME.md` · `imagenes/` | Pendiente de imágenes |
+| [XIII](ANEXO-XIII-prototipo-figma/LEEME.md) | Prototipo de alta fidelidad | Gráfico | Entregable principal del proyecto: el diseño visual construido en Figma Design aplicando la metodología de Atomic Design. | `LEEME.md` · `imagenes/` | Pendiente de enlace e imágenes |
 | [XIV](ANEXO-XIV-design-walkthrough/LEEME.md) | Skill `design-walkthrough` | Skill | Procedimiento para procesar la narración humana del prototipo y estructurar el dictado de diseño clasificando su origen. | `LEEME.md` · `SKILL.md` | Copia literal |
 | [XV](ANEXO-XV-navigation-map/LEEME.md) | Skill `navigation-map` | Skill | Procedimiento para reconciliar el dictado de diseño con las pantallas y generar el Mapa Navegacional validado. | `LEEME.md` · `SKILL.md` | Copia literal |
 | [XVI](ANEXO-XVI-agente-evaluador/LEEME.md) | Agente `@evaluador` | Agente | Configuración del agente que estructura las pruebas de usabilidad, con prohibición de simular participantes. | `LEEME.md` · `AGENTE.md` | Copia literal |
 | [XVII](ANEXO-XVII-usability-testing/LEEME.md) | Skill `usability-testing` | Skill | Procedimiento para redactar las tareas de prueba en lenguaje natural y definir el protocolo de moderación. | `LEEME.md` · `SKILL.md` | Copia literal |
 | [XVIII](ANEXO-XVIII-test-transcript-analyzer/LEEME.md) | Skill `test-transcript-analyzer` | Skill | Procedimiento para procesar las sesiones de usuario, exigiendo la separación entre cita literal, observación e inferencia. | `LEEME.md` · `SKILL.md` | Copia literal |
 | [XIX](ANEXO-XIX-orquestador-dcu/LEEME.md) | Agente `@orquestador-dcu` | Agente | Configuración del controlador central que gestiona los estados del flujo, las compuertas de aprobación y el ciclo de iteración. | `LEEME.md` · `AGENTE.md` | Copia literal |
-| [XX](ANEXO-XX-catalogo-configuracion/README.md) | Catálogo de configuración completa | Catálogo | Copia literal del framework: 7 agentes, 21 skills, 15 comandos y `opencode.json`. | `README.md` | 44 archivos |
-| [XXI](ANEXO-XXI-catalogo-artefactos/README.md) | Catálogo de artefactos | Catálogo | Índice completo de los 115 artefactos del ciclo DCU (113 activos + 2 archivados), con versión CSV. | `README.md` · `catalogo.md` · `catalogo.csv` | 115 artefactos |
-| [XXII](ANEXO-XXII-muestras-artefactos/README.md) | Muestras de artefactos | Selección | Selección de 17 artefactos representativos, copiados literalmente para impresión y cita. | `README.md` | 17 muestras |
+| [XX](ANEXO-XX-catalogo-configuracion/README.md) | Catálogo de configuración completa | Catálogo | Copia literal del framework: 7 agentes, 21 skills, 15 comandos y `opencode.json`. | `README.md` · `agentes/` · `skills/` · `comandos/` · `opencode.json` | 44 archivos |
+| [XXI](ANEXO-XXI-catalogo-artefactos/README.md) | Catálogo de artefactos | Catálogo | Índice completo de los 115 artefactos del ciclo DCU (113 activos + 2 archivados), con versión CSV. | `README.md` · `catalogo.md` · `catalogo.csv` · `archivados/` | 115 artefactos |
+| [XXII](ANEXO-XXII-muestras-artefactos/README.md) | Muestras de artefactos | Selección | Selección de 17 artefactos representativos, copiados literalmente para impresión y cita. | `README.md` · 17 archivos `.md` | 17 muestras |
 | [XXIII](ANEXO-XXIII-guia-figuras/README.md) | Guía de figuras y capturas | Guía | Guía de producción de las figuras 4–14: archivo, líneas y fragmento que debe capturarse. | `README.md` · `FIGURAS.md` | 10 listas + 2 pendientes |
 
 ## Correspondencia con el documento
 
-| Referencia del documento | Anexo | Qué contiene |
+| Referencia del documento | Anexo | Contenido |
 |---|---|---|
 | ANEXO I | [I](ANEXO-I-agente-elicitador/AGENTE.md) | Agente `@elicitador` completo |
 | ANEXO II | [II](ANEXO-II-context-elicitation/SKILL.md) | Skill `context-elicitation` completa |
@@ -60,89 +60,38 @@ Los anexos **I–XIX** siguen el orden progresivo de aparición en `escrito.md`:
 | Anexo de muestras | [XXII](ANEXO-XXII-muestras-artefactos/README.md) | 17 artefactos representativos |
 | Anexo de figuras | [XXIII](ANEXO-XXIII-guia-figuras/FIGURAS.md) | Fragmentos y guía de captura |
 
-## Cómo enlazar desde el documento
+## Composición del directorio
 
-Enlace absoluto a GitHub (recomendado para el documento final):
+| Bloque | Anexos | Contenido |
+|---|---|---|
+| Agentes | I, III, V, X, XVI, XIX | Copias literales de 6 agentes del framework. |
+| Skills | II, IV, VI, VII, VIII, IX, XI, XIV, XV, XVII, XVIII | Copias literales de 11 skills del flujo metodológico. |
+| Gráficos | XII, XIII | Mockups de Excalidraw y prototipo de Figma Design; pendientes de imágenes o enlace. |
+| Reproducibilidad | XX, XXI, XXII, XXIII | Catálogo de configuración, catálogo de artefactos, muestras y guía de figuras. |
 
-```text
-https://github.com/CrisHernz/Discovery_KOSMOLite/blob/main/anexos/ANEXO-I-agente-elicitador/AGENTE.md
-```
+## Conteos
 
-Enlace relativo (útil si el documento y el repositorio se distribuyen juntos):
-
-```markdown
-[Anexo I — Agente @elicitador](ANEXO-I-agente-elicitador/AGENTE.md)
-```
-
-Formato de cita sugerido:
-
-```text
-Anexo I. Agente @elicitador. Repositorio Discovery KOSMOLite.
-Disponible en: https://github.com/CrisHernz/Discovery_KOSMOLite/blob/main/anexos/ANEXO-I-agente-elicitador/AGENTE.md
-```
-
-Para una cita con contexto, enlaza al `LEEME.md` del anexo; para el contenido completo, enlaza al `SKILL.md` o `AGENTE.md`.
-
-## Convenciones
-
-1. **Copias literales.** Los archivos `AGENTE.md` y `SKILL.md` de los anexos I–XIX no se editan. Si el framework cambia, se vuelven a copiar.
-2. **Trazabilidad.** Cada copia declara su archivo fuente y su hash en `manifiesto.json`.
-3. **Una sola fuente de verdad.** Los artefactos activos viven en las etapas 01–06. El Anexo XXI los cataloga; el Anexo XXII solo selecciona muestras.
-4. **Imágenes pendientes.** Los anexos XII y XIII no se completan con imágenes inventadas. Se agregan cuando el autor las exporta.
-5. **Numeración por aparición.** I–XIX siguen el orden en que el lector encuentra agentes, skills y gráficos en `escrito.md`; no se agrupan por tipo.
-6. **Planificador fuera de la secuencia.** El agente `@planificador` no se cita como anexo individual en el documento. Se conserva en `_archivo/ANEXO-planificador/` y sigue documentado dentro del Anexo XX.
-
-## Conteos y notas de coherencia
-
-| Métrica | Valor | Nota |
+| Métrica | Valor | Detalle |
 |---|---:|---|
 | Anexos de contenido | 19 | I–XIX: 6 agentes + 11 skills + 2 gráficos |
 | Anexos de reproducibilidad | 4 | XX–XXIII |
 | Agentes | 7 | 6 con anexo individual + `@planificador` solo en el Anexo XX |
 | Skills | 21 | 11 con anexo individual + 10 solo en el Anexo XX |
-| Comandos | 15 | Puntos de entrada `/...` |
+| Comandos | 15 | Puntos de entrada del framework |
 | Artefactos con `artifact_id` | 115 | 113 activos + 2 archivados (`VDIR-001`, `MOOD-001`) |
-| Vínculos | 294 | `_traceability/vinculos.json` |
+| Vínculos de trazabilidad | 294 | Registro completo del proyecto |
 | Archivos con hash | 80 | 17 copias de agentes/skills + 44 de configuración + 2 archivados + 17 muestras |
-| Artefactos aprobados | 0 | Ningún `approved` |
+| Artefactos aprobados | 0 | Ningún artefacto con estado `approved` |
 
-### Sobre las “20 skills”
+## Notas de contenido
 
-El texto de conclusiones dice **20 skills**; la configuración real tiene **21**. La diferencia es `forms-exporter`, una skill opcional que no forma parte del flujo mínimo. Para que el documento y el repositorio coincidan:
+- **`@planificador` fuera de la secuencia.** No tiene anexo individual I–XIX porque el documento no lo cita como anexo. Su copia se conserva en `_archivo/ANEXO-planificador/` y su versión completa está dentro del Anexo XX (`agentes/planificador.md`).
+- **Anexos gráficos XII y XIII.** No contienen archivos con hash en esta versión. Sus `LEEME.md` describen qué imágenes o enlaces faltan; no se incluyeron imágenes inventadas ni capturas del prototipo legacy.
+- **Anexo XXIII.** Reúne la guía de figuras y capturas. Conserva dos documentos de apoyo (`README.md` y `FIGURAS.md`) y no copia imágenes.
+- **Sobre las “20 skills”.** El texto de conclusiones menciona 20 skills; la configuración real contiene 21. La diferencia es `forms-exporter`, una skill opcional que no forma parte del flujo mínimo.
+- **Sobre los “115 artefactos”.** El repositorio publica 113 artefactos activos; la tesis reporta 115 porque incluye `VDIR-001` y `MOOD-001`, archivados en la fecha de corte y conservados en `ANEXO-XXI-catalogo-artefactos/archivados/`.
+- **Sobre las figuras.** El texto contiene dos “Figura 13”: una para `usability-testing` (Anexo XVII) y otra para `test-transcript-analyzer` (Anexo XVIII). La guía del Anexo XXIII propone renumerar la segunda como Figura 15 y mantener la fotografía de la sesión como Figura 14.
 
-- Escribe **“21 skills (20 del flujo metodológico + 1 exportador opcional)”**, o
-- Escribe **“20 skills del flujo metodológico”** y aclara que `forms-exporter` no se contó.
+## Integridad
 
-### Sobre los “115 artefactos”
-
-El repositorio publica **113 artefactos activos**. La tesis reporta **115** porque incluye `VDIR-001` y `MOOD-001`, archivados en la fecha de corte. Ambos se conservan en `ANEXO-XXI-catalogo-artefactos/archivados/` para que el total coincida con la Tabla 7 y con la referencia de `FUNDAMENTOS-001`. El resto de `08-bitacora/` no se publica.
-
-### Sobre las figuras
-
-El texto tiene **dos “Figura 13”**: una para `usability-testing` (Anexo XVII) y otra para `test-transcript-analyzer` (Anexo XVIII). Se recomienda renumerar la segunda como **Figura 15** y mantener la fotografía de la sesión como **Figura 14**. La guía completa está en [`ANEXO-XXIII-guia-figuras/`](ANEXO-XXIII-guia-figuras/README.md).
-
-## Integridad y regeneración
-
-Verificar los hashes:
-
-```bash
-sha256sum -c anexos/SHA256SUMS
-```
-
-Regenerar después de un cambio:
-
-```bash
-# Catálogo de artefactos (Anexo XXI)
-node anexos/_scripts/generar-catalogo.mjs
-
-# Catálogo de configuración (Anexo XX)
-node anexos/_scripts/generar-catalogo-configuracion.mjs
-
-# Portadas de los anexos I–XIX
-node anexos/_scripts/generar-leemes.mjs
-
-# Manifiesto y hashes (Anexos I–XXII)
-SOURCE_COMMIT=$(git -C "../Empatiaq KOSMO Lite" rev-parse HEAD) node anexos/_scripts/generar-manifiesto.mjs
-```
-
-Los scripts están en [`_scripts/`](_scripts/) y no forman parte del cuerpo de la tesis. El manifiesto completo está en [`manifiesto.json`](manifiesto.json).
+Cada copia publicada tiene su hash SHA-256 registrado en [`manifiesto.json`](manifiesto.json) y en [`SHA256SUMS`](SHA256SUMS). El manifiesto resume el origen, la fecha de corte y el commit de cada archivo. Los scripts de generación que produjeron estos anexos se encuentran en [`_scripts/`](_scripts/) y no forman parte del cuerpo de la tesis.
